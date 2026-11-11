@@ -18,3 +18,21 @@ def calculate_avg(students):
 
 
 calculate_avg(students)
+
+'''
+
+def calculate_avg(students):
+    for student in students:
+        name = student.get("name")
+        grades = student.get("grades")
+        total = 0
+
+        for grade in grades:
+            total += grade
+
+        avg = total / len(grades)
+        print(f"{name}: {avg}")
+
+calculate_avg(students)
+
+'''
