@@ -17,4 +17,4 @@ def calculate_avg(students):
         print(f"{name}: {avg}")
 
 
-result = calculate_avg(students)
+calculate_avg(students)
